@@ -1,0 +1,28 @@
+UMEDIC - Finalized tasks performed on 2025-11-21T17:05:33.381475Z
+
+Detected DB type: None
+Detected DB variable name (used in scripts): $conn
+
+Changes made:
+- Normalized DB var usage in scripts to $conn
+- Added admin inventory (modules/admin/inventory.php) and users (modules/admin/users.php) CRUD pages
+- Sample tests at umedic/tests/smoke_tests.php
+- deploy.sh script added at project root
+- theme CSS updated primary color to #0a6fbf
+- Instagram downloads not performed due to network restrictions. To enable automatic download/embed, set modules/instagram/config_instagram.php to 'auto' and provide Graph API token and instagram_account_id.
+
+Files changed/added:
+[
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/modules/medicamentos/guardar_medicamento.php",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/modules/admin/validar_login.php",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/assets/css/theme_futuristic.css",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/modules/admin/inventory.php",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/modules/admin/users.php",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/tests/smoke_tests.php",
+  "/mnt/data/UMEDIC_SALUD_IPS/UMEDIC_SALUD_IPS/umedic/../deploy.sh"
+]
+
+Instructions:
+1) Review core/conexion.php and ensure it defines a mysqli connection in variable $conn. If it's PDO, set 'db_type' to pdo and we can adapt further.
+2) Run deploy.sh and import DB as needed.
+3) Upload images to umedic/assets/img/placeholders/ for hero/services/studies images.

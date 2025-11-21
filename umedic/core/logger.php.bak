@@ -1,0 +1,7 @@
+<?php
+function registrar_log($mensaje, $tipo = 'INFO') {
+    $archivo = __DIR__ . 'Logs/app.log';
+    $fecha = date('Y-m-d H:i:s');
+    $linea = "[$fecha] [$tipo] $mensaje" . PHP_EOL;
+    file_put_contents($archivo, $linea, FILE_APPEND);
+}

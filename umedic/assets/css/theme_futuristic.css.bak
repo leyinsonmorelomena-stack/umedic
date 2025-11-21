@@ -1,0 +1,32 @@
+
+/* theme_futuristic.css - Futuristic clinical theme */
+:root{
+  --primary:#0a6fbf; /* deepclinic blue */
+  --accent:#00b894; /* teal accent */
+  --muted:#6c757d;
+  --bg:#0b0f14; /* very dark background */
+  --card:#0f1720;
+  --glass: rgba(255,255,255,0.04);
+  --glass-2: rgba(255,255,255,0.02);
+  --radius: 12px;
+  --fw-heading: 700;
+  --fw-body: 400;
+}
+body { background: linear-gradient(180deg,#071026 0%, #081426 60%); color:#e9f2fb; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.header-brand { display:flex; align-items:center; gap:12px; }
+.header-brand img { height:48px; width:auto; border-radius:8px; box-shadow:0 6px 18px rgba(10,111,191,0.12); }
+.navbar { background: linear-gradient(90deg, rgba(10,111,191,0.14), rgba(0,184,148,0.06)); border-bottom:1px solid rgba(255,255,255,0.04); backdrop-filter: blur(6px); }
+.nav-link { color: rgba(233,242,251,0.85) !important; }
+.hero { padding:60px 0; text-align:center; }
+.hero .title { font-size:2rem; color:var(--primary); font-weight:800; letter-spacing: -0.5px; }
+.card-fut { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.04); border-radius:var(--radius); padding:20px; }
+.footer-section { background: linear-gradient(180deg, rgba(4,6,9,0.6), rgba(2,4,6,0.8)); border-top:1px solid rgba(255,255,255,0.03); color:rgba(233,242,251,0.8); padding:36px 0; }
+.btn-primary { background:var(--primary); border: none; box-shadow: 0 8px 24px rgba(10,111,191,0.18); }
+.btn-accent { background:var(--accent); color:#02121a; border:none; }
+.input-fut { background: rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.04); color: #e9f2fb; border-radius:8px; padding:10px; }
+.small-muted { color:var(--muted); font-size:0.9rem; }
+.section-title { color: #cfe9ff; font-weight:700; margin-bottom:12px; }
+.grid-3 { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+.card-media img { width:100%; height:180px; object-fit:cover; border-radius:8px; }
+.badge-fut { background: rgba(0,184,148,0.12); color:var(--accent); padding:6px 10px; border-radius:999px; font-weight:700; }
+`

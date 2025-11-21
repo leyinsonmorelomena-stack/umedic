@@ -1,0 +1,1 @@
+<?php include_once __DIR__ . '/reclamar_medicamento.php'; echo '<div class="container"><div class="alert alert-success">Reclamo registrado correctamente.</div></div>'; ?>
